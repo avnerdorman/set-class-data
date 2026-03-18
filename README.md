@@ -29,7 +29,8 @@ Each entry has the following fields:
 
 ### Notation
 
-- **T** = pitch class 10, **E** = pitch class 11 (used in prime forms and ICVs where needed)
+- **T** = pitch class 10, **E** = pitch class 11 (used in prime forms)
+- In ICV values, **`t`** = 10 (e.g. `11-1` has ICV `ttttt5` meaning each of ic1–ic5 appears 10 times, ic6 appears 5 times)
 - **ICV** positions: `icv[0]`=ic1, `icv[1]`=ic2, ..., `icv[5]`=ic6
 - **tSym**: T₀ always maps a set to itself, so tSym ≥ 1 for all sets
 - **iSym**: 0 means the set has no inversional symmetry at any TₙI level
