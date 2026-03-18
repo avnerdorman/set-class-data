@@ -248,6 +248,6 @@
     { "forte": "10-5",  "cardinality": 10, "primeForm": "(012345789T)",  "icv": "888894", "tSym": 1, "iSym": 1 },
     { "forte": "10-6",  "cardinality": 10, "primeForm": "(012346789T)",  "icv": "888885", "tSym": 2, "iSym": 2 },
 
-    { "forte": "11-1",  "cardinality": 11, "primeForm": "(0123456789T)", "icv": "AAAAAAA", "tSym": 12, "iSym": 12 }
+    { "forte": "11-1",  "cardinality": 11, "primeForm": "(0123456789T)", "icv": "ttttt5", "tSym": 12, "iSym": 12 }
   ]
 }
